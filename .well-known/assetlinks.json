@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.mishael_nilsson.twa",
+        "sha256_cert_fingerprints": ["D9:83:EA:3A:49:42:DB:DE:52:81:0F:2B:09:FF:D4:48:56:63:6E:79:3B:01:D0:74:E3:4D:97:03:AF:52:7D:F8"]
+      }
+    }]
